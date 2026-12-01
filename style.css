@@ -1,41 +1,58 @@
 
 body {
-    background-color: #168000;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eee;
+}
+
+nav {
+    height: 100px;
+    background: white;
+    display: flex;
+    align-items: center;
+    position: relative;
+    border-bottom: 2px solid black;
+}
+
+.nav-links {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-links a {
     color: black;
-    font-family: "Times New Roman", serif;
-    margin: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    position: relative;
+    z-index: 2;
+}
+
+.nav-links a:hover {
+    color: goldenrod;
+}
+
+/* Chess pieces */
+.piece {
+    position: absolute;
+    width: 55px;
+    height: 65px;
+    object-fit: contain;
+    top: 17px;
+    left: 28px;
+    transform: translateX(-50%);
+    transition: left 2s ease-in-out;
+}
+
+#queen {
+    opacity: 0;
+    transition: opacity 0.5s ease;
 }
 
 h1 {
-    color: orange;
     text-align: center;
-    font-size: 30px;
-    margin-top: 20px;
-    margin-bottom: 22px;
+    margin-top: 100px;
 }
-
-h3 {
-    font-size: 18px;
-}
-
-p {
-    font-size: 16px;
-}
-
-hr {
-    border: none;
-    height: 2px;
-    background-color: white;
-}
-
-img {
-    width: 120px;
-    height: auto;
-}
-
-a {
-    color: blue;
-    text-decoration: underline;
-}
-
-
